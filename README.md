@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://m-files.cdn1.cc/lpfile/3/9/2/39237a9a8a08fd9abe335086b183f1e3/-/resize/256/-/format/webp/-/quality/88/f.png" width="72" height="72" alt="Эльдарь">
+<img src="https://m-files.cdn1.cc/lpfile/3/9/2/39237a9a8a08fd9abe335086b183f1e3/-/resize/256/-/format/webp/-/quality/88/f.png" width="72" height="72" alt="Эльдарь Браузер">
 
 # Эльдарь Браузер
 
@@ -8,7 +8,7 @@
 
 [Скачать](https://eldar-market.ru/browser/download) &nbsp; [О браузере](https://eldar-market.ru/browser) &nbsp; [Политика конфиденциальности](https://eldar-market.ru/browser/privacy)
 
-<img src="https://m-files.cdn1.cc/lpfile/d/0/7/d071a60608159680118f6bf87716ac8f.png" width="860" alt="Главная страница Эльдарь Браузера с поиском Holms, часами и вкладками слева">
+<img src="https://m-files.cdn1.cc/lpfile/2/9/8/2984efcd87391fabc009ad5759b54d26.png" width="900" alt="Окно Эльдарь Браузера: вкладки слева, поиск Holms, часы и кнопка Люси">
 
 </div>
 
@@ -16,35 +16,45 @@
 
 ## Скачать
 
-Актуальная версия: **1.0.0**. Все файлы лежат на официальном сервере обновлений.
+Актуальная версия: **1.0.0**. Все файлы лежат на официальном сервере обновлений. [Страница загрузки](https://eldar-market.ru/browser/download) сама определит вашу систему и отметит подходящий установщик; для macOS понадобится выбрать процессор.
 
 | Система | Файл | Ссылка |
 | --- | --- | --- |
 | Windows 10 и 11, 64 бита | Установщик .exe, около 110 МБ | [Скачать](https://maps.eldar-market.ru/updates/%D0%AD%D0%BB%D1%8C%D0%B4%D0%B0%D1%80%D1%8C-%D0%A3%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D1%89%D0%B8%D0%BA-1.0.0.exe) |
 | Linux x86_64 | AppImage, без установки | [Скачать](https://maps.eldar-market.ru/updates/Eldar-Browser-1.0.0-x86_64.AppImage) |
 | Linux x86_64 | Пакет .deb для Ubuntu и Debian | [Скачать](https://maps.eldar-market.ru/updates/Eldar-Browser-1.0.0-amd64.deb) |
-| macOS, Apple Silicon | DMG для M1, M2, M3 и M4 | [Скачать](https://maps.eldar-market.ru/updates/Eldar-Browser-1.0.0-arm64.dmg) |
+| macOS, Apple Silicon | Установщик для процессоров Apple Silicon | [Скачать](https://maps.eldar-market.ru/updates/Eldar-Browser-1.0.0-arm64.dmg) |
 | macOS, Intel | DMG для процессоров Intel | [Скачать](https://maps.eldar-market.ru/updates/Eldar-Browser-1.0.0-x64.dmg) |
 
 Каналы обновлений: [latest.yml](https://maps.eldar-market.ru/updates/latest.yml) для Windows, [latest-linux.yml](https://maps.eldar-market.ru/updates/latest-linux.yml) для Linux, [latest-mac.yml](https://maps.eldar-market.ru/updates/latest-mac.yml) для macOS.
 
-## Что внутри
+## Что умеет Эльдарь Браузер
+
+<img align="right" width="128" height="128" src="https://m-files.cdn1.cc/lpfile/f/4/0/f4018d5f6034bb61c8de30957e04c942/-/resize/512/-/format/webp/-/quality/90/f.png" alt="Люси, ИИ-агент Эльдарь Браузера">
 
 - **Люси**: ИИ-агент открывает сайты, ищет информацию, заполняет формы и отвечает на вопросы. Знает текущую дату и время.
-- **Реклама и приватность**: блокировка рекламы и трекеров, приватное окно без истории. История, закладки, настройки и загрузки хранятся на компьютере.
+- **Вкладки**: панель слева, справа, сверху или снизу, восстановление сессии и поиск по странице.
+- **Поиск и сервисы**: поиск Holms, почта, карты, музыка и Люси в одном окне.
+- **Приватность**: блокировка рекламы и трекеров, приватное окно без истории. История, закладки, настройки и загрузки хранятся на компьютере.
 - **Перевод**: перевод текста страниц и надписей на изображениях. Повторные переводы берутся из кэша.
 - **Пароли и карты**: шифрованное хранилище на устройстве, вход по паролю и коду 2FA, QR-код для подключения и автозаполнение форм.
-- **Вкладки и сессия**: панель вкладок слева, справа, сверху или снизу, восстановление сессии и поиск по странице.
-- **Сервисы Эльдарь**: поиск Holms, почта, карты, музыка и Люси в одном окне.
 - **Обновления**: проверка при запуске и раз в 6 часов, загрузка в фоне и установка при перезапуске.
 
-<img src="https://m-files.cdn1.cc/lpfile/5/3/7/5370dd5aa5652d9bece40fed23732889.png" width="720" alt="Настройки внешнего вида Эльдарь Браузера">
+<br clear="right">
+
+<div align="center">
+
+<img src="https://m-files.cdn1.cc/lpfile/d/4/0/d40fd5783983c9e6f914d08ce85df975.png" width="820" alt="Верхняя панель Эльдарь Браузера: вкладка, поиск Holms, кнопка Люси и управление окном">
+
+<img src="https://m-files.cdn1.cc/lpfile/d/9/f/d9f2c29c6dc10ffbca82b5aa4423eb01.png" width="190" alt="Панель вкладок слева"> &nbsp; <img src="https://m-files.cdn1.cc/lpfile/b/e/1/be10f3560ecee6494a7b43ba8958f6b9.png" width="600" alt="Главная страница: поиск Holms, часы и быстрые сайты">
+
+</div>
 
 ## Первый запуск
 
 - **Windows**: установщик не подписан цифровым сертификатом. Windows может показать предупреждение «Неизвестный издатель». Нажмите «Подробнее», затем «Выполнить в любом случае».
 - **Linux**: для AppImage выдайте права на запуск: `chmod +x Eldar-Browser-1.0.0-x86_64.AppImage`.
-- **macOS**: приложение подписано ad-hoc. Откройте «Системные настройки», затем «Конфиденциальность и безопасность» и нажмите «Всё равно открыть». Автообновление на macOS пока недоступно.
+- **macOS**: приложение подписано ad-hoc. Откройте «Системные настройки», затем «Конфиденциальность и безопасность», затем «Всё равно открыть». Автообновление на macOS пока недоступно.
 
 Скачивайте программу только с официальных страниц. Параметры и данные пользователя хранятся локально; анонимную статистику запросов можно отключить в настройках. Подробнее: [политика конфиденциальности](https://eldar-market.ru/browser/privacy).
 
