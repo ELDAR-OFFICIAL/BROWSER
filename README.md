@@ -12,7 +12,9 @@
 <img src="https://img.shields.io/badge/%D0%BF%D0%BB%D0%B0%D1%82%D1%84%D0%BE%D1%80%D0%BC%D1%8B-Windows%20%7C%20Linux%20%7C%20Android-34C759?style=flat-square&labelColor=1C1C1E" alt="Windows, Linux, Android">
 <img src="https://img.shields.io/badge/%D0%BB%D0%B8%D1%86%D0%B5%D0%BD%D0%B7%D0%B8%D1%8F-%D0%BF%D1%80%D0%BE%D0%BF%D1%80%D0%B8%D0%B5%D1%82%D0%B0%D1%80%D0%BD%D0%B0%D1%8F-8E8E93?style=flat-square&labelColor=1C1C1E" alt="Проприетарная лицензия">
 
-<img src="https://m-files.cdn1.cc/lpfile/6/3/7/637bb1d43bd59af05f374cb1cb02bf37/-/resize/1400/-/format/webp/-/quality/88/f.png" width="760" alt="Эльдарь Браузер в тёмной и светлой теме: боковая панель вкладок, поиск Holms, часы и быстрые сайты">
+<img src="assets/desktop-light.png" width="820" alt="Главная страница Эльдарь Браузера в светлой теме: поиск Holms, часы и быстрые сайты">
+
+<img src="assets/desktop-dark.png" width="820" alt="Главная страница Эльдарь Браузера в тёмной теме: поиск Holms, часы и быстрые сайты">
 
 </div>
 
